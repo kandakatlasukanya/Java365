@@ -1,7 +1,7 @@
 
 import java.util.ArrayList;
 
-public class Dec01 {
+public class ArrayListOperations {
     public static void main(String[] args) {
 
         // Create an ArrayList
