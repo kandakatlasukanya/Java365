@@ -1,0 +1,28 @@
+
+import java.util.*;
+
+public class SortingCollections {
+    public static void main(String[] args) {
+
+        // Creating an ArrayList
+        ArrayList<Integer> list = new ArrayList<>();
+
+        // Adding elements
+        list.add(50);
+        list.add(10);
+        list.add(40);
+        list.add(20);
+        list.add(30);
+
+        // Display original list
+        System.out.println("Original List: " + list);
+
+        // Sorting in ascending order
+        Collections.sort(list);
+        System.out.println("Ascending Order: " + list);
+
+        // Sorting in descending order
+        Collections.sort(list, Collections.reverseOrder());
+        System.out.println("Descending Order: " + list);
+    }
+}
